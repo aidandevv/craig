@@ -6,8 +6,8 @@
   "license": "MIT",
   "private": true,
   "dependencies": {
-    "@remotion/cli": "4.0.523",
-    "@remotion/tailwind-v4": "4.0.523",
+    "@remotion/cli": "4.0.549",
+    "@remotion/tailwind-v4": "4.0.549",
     "@remotion/video-matting": "^4.0.523",
     "@remotion/whisper-webgpu": "^4.0.523",
     "react": "19.2.3",
